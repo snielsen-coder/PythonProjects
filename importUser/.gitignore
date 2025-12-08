@@ -1,0 +1,5 @@
+# Ignore log files
+*.log
+
+# Ignore the environment files
+env.ini
