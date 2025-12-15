@@ -4,7 +4,7 @@ use abc_products;
 
 -- create test userid and grant access 
 /*
-CREATE USER 'goofball'@'localhost' identified By 'Test!234';
+CREATE USER 'goofball'@'localhost' identified By '';
 select user, host from mysql.user;
 show grants for 'goofball'@'localhost';
 grant all privileges on *.* to 'goofball'@'localhost';
